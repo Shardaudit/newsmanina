@@ -1,0 +1,8 @@
+step 1. 
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+step 2. 
+venv\Scripts\activate
+
+step 3.
+streamlit run news.py 
